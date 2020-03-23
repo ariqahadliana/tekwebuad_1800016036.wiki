@@ -7,6 +7,9 @@ Langkah langkah istallasi :
 • Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
 Jawab :
 
+![07](https://user-images.githubusercontent.com/62318676/77296723-c6cb2200-6d1a-11ea-9683-b648acf21477.png)
+- Untuk melihat apakah Angular sudah terinstal atau belum bisa menggunakan perintah ng --version, yang mana bisa juga digunakan untuk mengetahui versi dari Angular yang sudah terinstal.
+
 ![01](https://user-images.githubusercontent.com/62318676/77295830-2f190400-6d19-11ea-85e5-65fc7e822c90.png)
 
 - Kemudian kita masuk kedalam folder tadi dengan cara :
