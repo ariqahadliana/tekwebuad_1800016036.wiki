@@ -9,8 +9,8 @@ Jawab :
 
 ![01](https://user-images.githubusercontent.com/62318676/77295830-2f190400-6d19-11ea-85e5-65fc7e822c90.png)
 
-Kemudian kita masuk kedalam folder tadi dengan cara :
-Cd tekweb1800016036
+- Kemudian kita masuk kedalam folder tadi dengan cara :
+  Cd tekweb1800016036
 
 - Kemudian masuk ke server dengan cara :
   Ng serve
