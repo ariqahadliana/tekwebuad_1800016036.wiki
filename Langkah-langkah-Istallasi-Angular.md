@@ -74,9 +74,9 @@ Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat seb
 2. git status
 3. git add .
 4. git status
-5. git commit  -m "tekweb1800016004"
-6. git remote add origin https://github.com/ruifaq/tekwebuad_-1800016004-.git
-7. git push -u origin master
+5. git commit  -m "tekweb1800016036"
+6. git clone https://github.com/ariqahadliana/tekwebuad_1800016036.git
+7. git push --force origin master
 
 ![08](https://user-images.githubusercontent.com/62318676/77308853-33035100-6d2e-11ea-921a-8d9800361ea6.png)
 
