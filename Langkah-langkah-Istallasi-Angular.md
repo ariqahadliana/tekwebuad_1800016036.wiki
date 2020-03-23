@@ -1,4 +1,4 @@
-Langkah langkah istallasi
+Langkah langkah istallasi :
 1. Sudah memasang aplikasi NodeJS
 2. Kemudian masuk kedalam windows R – cmd
 3. Kemudian npm install -g @angular/cli
