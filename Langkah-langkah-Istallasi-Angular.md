@@ -34,7 +34,7 @@ Jawab :
 
 ![05](https://user-images.githubusercontent.com/62318676/77295853-34764e80-6d19-11ea-94c1-400e2d19ec0e.png)
 
-8. Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
+Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 
 <html>
 <html lang="en">
