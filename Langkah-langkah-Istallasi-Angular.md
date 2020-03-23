@@ -6,3 +6,58 @@ Langkah langkah istallasi
 
 • Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
 Jawab :
+![01](https://user-images.githubusercontent.com/62318676/77295830-2f190400-6d19-11ea-85e5-65fc7e822c90.png)
+
+Kemudian kita masuk kedalam folder tadi dengan cara :
+Cd tekweb1800016036
+
+Kemudian masuk ke server dengan cara :
+Ng serve
+
+![02](https://user-images.githubusercontent.com/62318676/77295842-30e2c780-6d19-11ea-8136-cafd18743aa3.png)
+
+Kemudian untuk menjalankan folder yang sduah di buat dengan cara :
+Buka web browser , lalu : Localhost:4200 
+
+![03](https://user-images.githubusercontent.com/62318676/77295845-3213f480-6d19-11ea-8d19-f90cafb71ba5.png)
+
+Output dari localhost:4200
+
+![04](https://user-images.githubusercontent.com/62318676/77295849-33ddb800-6d19-11ea-9bce-7ea3cc4e6270.png)
+
+Kemudian kita membuka hasil folder yang kita buat tadi
+
+![05](https://user-images.githubusercontent.com/62318676/77295853-34764e80-6d19-11ea-94c1-400e2d19ec0e.png)
+
+•Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
+<html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tekweb1800016038</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <app-root>
+<head>
+<h1> Ariqah Adliana Siregar </h1>
+<h3>1800016036</h3>
+</head>
+<body>
+<ul>
+<li><a>Praktikum 1</a></li>
+<li><a>Praktikum 2</a></li>
+<li><a>Praktikum 3</a></li>
+<li><a>Praktikum 4</a></li>
+<li><a>Praktikum 5</a></li>
+<li><a>Praktikum 6</a></li>
+<li><a>Praktikum 7</a></li>
+<li><a>Praktikum 8</a></li>
+<li><a>Praktikum 9</a></li>
+<li><a>Praktikum 10</a></li>
+</ul> </body>
+</html>
+
+![06](https://user-images.githubusercontent.com/62318676/77295820-2d4f4080-6d19-11ea-929c-a1277b7920db.png)
