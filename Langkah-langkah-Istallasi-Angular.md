@@ -4,6 +4,7 @@ Langkah langkah istallasi :
 3. Kemudian npm install -g @angular/cli
 4. Kemudian enter dan tunggu hingga aplikasi selesai terinstal.
 
+
 Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
 Jawab :
 
@@ -33,6 +34,7 @@ Jawab :
 7. Kemudian kita membuka hasil folder yang kita buat tadi pada laptop C:\Users\ariqah\tekweb1800016036\src
 
 ![05](https://user-images.githubusercontent.com/62318676/77295853-34764e80-6d19-11ea-94c1-400e2d19ec0e.png)
+
 
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 
