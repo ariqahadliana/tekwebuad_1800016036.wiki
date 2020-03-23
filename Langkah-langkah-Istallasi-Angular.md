@@ -4,7 +4,7 @@ Langkah langkah istallasi :
 3. Kemudian npm install -g @angular/cli
 4. Kemudian enter dan tunggu hingga aplikasi selesai terinstal.
 
-• Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
+Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
 Jawab :
 
 ![07](https://user-images.githubusercontent.com/62318676/77296723-c6cb2200-6d1a-11ea-9683-b648acf21477.png)
@@ -14,8 +14,7 @@ Jawab :
 
 - Kemudian kita masuk kedalam folder tadi dengan cara :
   Cd tekweb1800016036
-
-- Kemudian masuk ke server dengan cara :
+  Kemudian masuk ke server dengan cara :
   Ng serve
 
 ![02](https://user-images.githubusercontent.com/62318676/77295842-30e2c780-6d19-11ea-8136-cafd18743aa3.png)
