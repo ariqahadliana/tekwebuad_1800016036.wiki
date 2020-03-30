@@ -1,7 +1,7 @@
 1.	Login server menggunakan Jendela + R  = CMD,
 Kemudian klik : 
-cd tekweb1800016036
-ng serve
+* cd tekweb1800016036
+* ng serve
 ![01](https://user-images.githubusercontent.com/62318676/77916078-b4288e00-72c2-11ea-99e7-9d66f361af6d.png)
  
 2.	Masuk kedalam projek dengan resipotory yang kemarin dengan cara localhost:4200,
