@@ -27,9 +27,9 @@ Outputnya :
 ![03](https://user-images.githubusercontent.com/62318676/77916045-abd05300-72c2-11ea-91f4-888081d9b4bd.png)
  
 3.	Kemudian membuat folder baru pada pages tadi cara :
-$ ng generate component pages/home
-$ ng generate component pages/student
-$ ng generate component pages/teacher
+* $ ng generate component pages/home
+* $ ng generate component pages/student
+* $ ng generate component pages/teacher
 
 <img width="391" alt="014" src="https://user-images.githubusercontent.com/62318676/77916959-17ff8680-72c4-11ea-8ae0-1d7758ff75b4.PNG">
 
@@ -39,9 +39,9 @@ $ ng generate component pages/teacher
 
 5.	Terdapat perubahan pada module app yaitu :
 
-import { HomeComponent } from './pages/home/home.component';
-import { StudentComponent } from './pages/student/student.component';
-import { TeacherComponent } from './pages/teacher/teacher.component';
+* import { HomeComponent } from './pages/home/home.component';
+* import { StudentComponent } from './pages/student/student.component';
+* import { TeacherComponent } from './pages/teacher/teacher.component';
 
 disini import berfungsi sebagai pemanggil agar biasa ngelink pada forder yang dituju.
 
@@ -49,9 +49,9 @@ disini import berfungsi sebagai pemanggil agar biasa ngelink pada forder yang di
 
 6.	Setelah mengedit di app- module , kemudian kita ke app-routing yang mana berguna untuk link real di pemanggilan menghubungkan  component-component
 
-import { HomeComponent } from './pages/home/home.component';
-import { StudentComponent } from './pages/student/student.component';
-import { TeacherComponent } from './pages/teacher/teacher.component';
+* import { HomeComponent } from './pages/home/home.component';
+* import { StudentComponent } from './pages/student/student.component';
+* import { TeacherComponent } from './pages/teacher/teacher.component';
 
 
 const routes: Routes = [
