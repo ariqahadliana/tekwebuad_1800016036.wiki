@@ -97,6 +97,15 @@ Localhost4200/student
 Localhost4200/teacher
 ![013](https://user-images.githubusercontent.com/62318676/77916074-b38ff780-72c2-11ea-9eb1-b3017cef1ff2.png)
 
+Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat sebelumnya :
 
+    git init
+    git status
+    git add .
+    git status
+    git commit -m "tekweb1800016036"
+    git push -u origin master
+    git clone https://github.com/ariqahadliana/tekwebuad_1800016036.git
+    git push --force origin master
 
 
