@@ -108,4 +108,5 @@ Ini adalah langkah - langkah untuk upload folder projek yang telah kita buat seb
     git clone https://github.com/ariqahadliana/tekwebuad_1800016036.git
     git push --force origin master
 
+![baru](https://user-images.githubusercontent.com/62318676/77981021-07d2c000-7333-11ea-91ee-101fc80beefb.jpg)
 
